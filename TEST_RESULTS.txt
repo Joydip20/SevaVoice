@@ -1,0 +1,94 @@
+
+> sevavoice@1.1.0 test
+> node --experimental-strip-types --test tests/*.test.ts
+
+TAP version 13
+# (node:1201) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: key-free HTTP API: validation, confirmation, duplicate protection, persistence, isolation and reset
+ok 1 - key-free HTTP API: validation, confirmation, duplicate protection, persistence, isolation and reset
+  ---
+  duration_ms: 417.992976
+  type: 'test'
+  ...
+# (node:1202) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: en: four-turn confirmed booking
+ok 2 - en: four-turn confirmed booking
+  ---
+  duration_ms: 4.03358
+  type: 'test'
+  ...
+# Subtest: bn: four-turn confirmed booking
+ok 3 - bn: four-turn confirmed booking
+  ---
+  duration_ms: 1.447458
+  type: 'test'
+  ...
+# Subtest: hi: four-turn confirmed booking
+ok 4 - hi: four-turn confirmed booking
+  ---
+  duration_ms: 0.490538
+  type: 'test'
+  ...
+# Subtest: ta: four-turn confirmed booking
+ok 5 - ta: four-turn confirmed booking
+  ---
+  duration_ms: 0.23903
+  type: 'test'
+  ...
+# Subtest: te: four-turn confirmed booking
+ok 6 - te: four-turn confirmed booking
+  ---
+  duration_ms: 2.780875
+  type: 'test'
+  ...
+# Subtest: mr: four-turn confirmed booking
+ok 7 - mr: four-turn confirmed booking
+  ---
+  duration_ms: 0.13322
+  type: 'test'
+  ...
+# Subtest: explicit confirmation does not infer yes from a sentence containing no
+ok 8 - explicit confirmation does not infer yes from a sentence containing no
+  ---
+  duration_ms: 0.789588
+  type: 'test'
+  ...
+# Subtest: emergency interrupts pending booking
+ok 9 - emergency interrupts pending booking
+  ---
+  duration_ms: 0.238869
+  type: 'test'
+  ...
+# Subtest: unclear input does not commit booking
+ok 10 - unclear input does not commit booking
+  ---
+  duration_ms: 0.682417
+  type: 'test'
+  ...
+# Subtest: date and times use IST
+ok 11 - date and times use IST
+  ---
+  duration_ms: 0.609337
+  type: 'test'
+  ...
+# Subtest: today past time is unavailable
+ok 12 - today past time is unavailable
+  ---
+  duration_ms: 0.341133
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 533.660729
+
+Syntax transpilation: 14 files, 0 diagnostics. Not a complete type-check.
+
+Limitations: npm registry DNS lookup failed (EAI_AGAIN); Docker is unavailable; full build, type check, live speech, live Gemini, browser reminder playback and deployment remain unverified.

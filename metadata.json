@@ -1,0 +1,6 @@
+{
+  "name": "SevaVoice",
+  "description": "Multilingual Voice-First AI Healthcare Assistant for India supporting Bengali, Hindi, Tamil, Telugu, Marathi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
